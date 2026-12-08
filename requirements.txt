@@ -1,0 +1,8 @@
+httpx==0.28.1
+imageio-ffmpeg==0.8.2
+instaloader==4.16.1
+Pillow==13.0.0
+python-dotenv==1.2.4
+python-telegram-bot==22.8
+requests==2.34.2
+yt-dlp==2026.12.6
